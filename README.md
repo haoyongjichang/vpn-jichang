@@ -3,7 +3,7 @@
 > 收集整理高速稳定 VPN / 机场服务，包括 IPLC、IEPL、中转线路、Clash、V2Ray、Shadowsocks 节点，以及 ChatGPT、Netflix、Disney+ 等流媒体优化线路。
  
 > 以下列表如果访问不了，可以[点击此处](https://ggddxx.com/)查看其他可用机场。
-> 📅更新时间：2026-08-04。
+> 📅更新时间：2026-11-24。
 
 ---
 
